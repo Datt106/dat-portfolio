@@ -1,0 +1,144 @@
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">03 &middot; D&#1EF1; &#7841;n ti&ecirc;n; bi&#7871;n</div>
+    <h2>D&#1EF1; &#7841;n &#7843;i&#7871; c&#1EE7; t&#7889;i</h2>
+    <p class="section-sub">M&#1ED9;t s&#7881; d&#1EF1; &#7841;n &aacute;n h&agrave;nh: pipeline d&#1EEB; li&#1EC7;u, kho d&#1EEB; li&#1EC7;u, ph&acirc;n t&iacute;ch kinh doanh.</p>
+
+    <div class="proj-grid">
+
+      <div class="card proj">
+        <div class="proj-head">
+          <h3>NYC Taxi Data Pipeline 2024</h3>
+          <span class="flag core">Core</span>
+        </div>
+        <p>Pipeline Big Data x&#7917; l&yacute; d&#1EEB; li&#1EC7;u taxi NYC theo m&ocirc;i h&igrave;nh Medallion, ch&#7841;y tr&ecirc;n Apache Spark (PySpark) v&#1EDB;i 12 file Parquet th&#432;&#1EEB; ni&ecirc;n 2024.</p>
+        <ul>
+          <li>X&#7917; l&yacute; h&#417;n 41.17 tri&#1EC7;u chuy&#1EBFn; xe c&#7911;a Yellow Taxi</li>
+          <li>Bronze: chu&#1EA9;n h&oacute;a schema, th&ecirc;m metadata lineage (<code>_ingestion_timestamp</code>, <code>_source_file</code>, <code>_batch_id</code>)</li>
+          <li>Silver: l&agrave;m s&#1EA1ch, chu&#1EA9;n h&oacute;a t&ecirc;n snake_case, t&iacute;nh derived metrics (tip %, qu&atilde;ng gi&#7913;), l&#1ECD7;c d&#1EEB; li&#1EC7;u kh&ocirc;ng h&#1EE1p l&#7871;</li>
+          <li>Gold: 4 mart &mdash; Monthly KPIs, Top Routes (Window Rank), Hourly Demand, Payment &amp; Tips</li>
+          <li>Broadcast Join b&#1EA3ng tra c&#1EE7u 265 khu v&#1EE5;c taxi, ph&acirc;n v&ugrave;ng theo n&#259;m/th&aacute;ng</li>
+          <li>B&#1EA3ng audit ghi l&#1EA1;i c&aacute;c b&#1EA3n ghi b&#1ECB1 lo&#7841;i</li>
+        </ul>
+        <div class="metrics">
+          <div class="metric"><b>41.17M</b><span>chuy&#1EBFn; xe x&#1EFB; l&yacute;</span></div>
+          <div class="metric"><b>4</b><span>m&ocirc;i h&igrave;nh d&#7919; li&#1EC7;u Gold</span></div>
+          <div class="metric"><b>12</b><span>ph&acirc;n v&ugrave;ng Parquet</span></div>
+        </div>
+        <div class="proj-foot">
+          <div class="stack"><span class="mini">PySpark</span><span class="mini">Parquet</span><span class="mini">Snappy</span><span class="mini">Mermaid</span></div>
+          <a href="https://github.com/Datt106/NYC-Taxi-Data-Pipeline" target="_blank" rel="noopener">Xem repo &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card proj">
+        <div class="proj-head">
+          <h3>Data Warehouse cho E-commerce</h3>
+          <span class="flag core">Core</span>
+        </div>
+        <p>Kho d&#1EEB; li&#1EC7;u end-to-end cho n&#1EE3;n t&#1EA3ng th&#432;&#1EE3;m &#1EA1;i &#1EA9;t tr&ecirc;n Databricks, theo m&ocirc;i h&igrave;nh Medallion v&agrave; Delta Lake, k&egrave;m dashboard Power BI v&agrave; h&#1EC7; th&#1ED1ng c&#7843;nh b&aacute;o doanh thu.</p>
+        <ul>
+          <li>Bronze: n&#1EA1p d&#1EEB; li&#1EC7;u th&ocirc; t&ecirc; CSV v&agrave;o Delta table k&egrave;m metadata ngu&#1ED3n</li>
+          <li>Silver: x&#1EFB; l&yacute; gi&aacute; tr&#7887; thi&#1EBFu, chu&#1EA9;n h&oacute;a schema, join d&#1EEB; li&#1EC7;u</li>
+          <li>Gold: x&acirc;y d&#1EF1;ng fact/dimension tables t&#1ED1;i &#1EE3u cho truy v&#1EA5n ph&acirc;n t&iacute;ch</li>
+          <li>Business reporting: ph&acirc;n t&iacute;ch doanh thu theo th&#1ED1;i gian, xu h&#432;&#1ED9;ng &#273;&#417;n h&agrave;ng, h&agrave;nh vi kh&aacute;ch h&agrave;ng, hi&#7871;u su&#7845;t s&#7841;n ph&#1EA9m</li>
+          <li>Alert system: c&#7843;nh b&aacute;o khi t&#1EB1; l&#1ED9; t&#1EBB;ng tr&#01B0;&#1EEB;ng &gt; 30% ho&#1EB7;c gi&#1EA3m &lt; -20%</li>
+        </ul>
+        <div class="metrics">
+          <div class="metric"><b>3</b><span>t&#1EA7ng Delta Lake</span></div>
+          <div class="metric"><b>4</b><span>ch&#1EC9; s&#7881; KPI tr&ecirc;n dashboard</span></div>
+        </div>
+        <div class="proj-foot">
+          <div class="stack"><span class="mini">Databricks</span><span class="mini">Delta Lake</span><span class="mini">Spark</span><span class="mini">Power BI</span></div>
+          <a href="https://github.com/Datt106/Data-Warehouse-cho-E-commerce" target="_blank" rel="noopener">Xem repo &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card proj">
+        <div class="proj-head">
+          <h3>Kimball DW &mdash; Ad Pageview Analytics</h3>
+          <span class="flag core">Core</span>
+        </div>
+        <p>X&acirc;y d&#1EF1;ng kho d&#1EEB; li&#1EC7;u star schema theo Kimball t&#7911; log pageview qu&#7843;ng c&aacute;o tr&#234;n 2 n&#7871;n t&#1EA3ng Mobile v&agrave; PC, l&#1B0u tr&#1EEB HDFS v&agrave; x&#1EEB; l&yacute; b&#1EB1ng Spark.</p>
+        <ul>
+          <li>1 fact table <code>fact_pageview_hourly</code> + 5 dimension: time, date, platform, domain, location</li>
+          <li>GeoIP lookup offline qua DB-IP mmdb &rarr; ph&acirc;n t&iacute;ch ph&acirc;n b&#1ED1; &#226; l&iacute; theo IP</li>
+          <li>4 b&agrave;i to&aacute;n m&#1EA9u: top domain theo ng&agrave;y, ph&acirc;n b&#1ED1; &#226; l&iacute;, hourly access pattern, ph&acirc;n t&iacute;ch theo n&#1EC1;n t&#1EA3ng</li>
+          <li>Orchestration b&#1EB1;ng script bash ch&#7841;y 10 ng&agrave;y d&#7911; li&#1EC7;u</li>
+          <li>Output song song Parquet (cho BI) v&agrave; CSV (cho analyst)</li>
+        </ul>
+        <div class="metrics">
+          <div class="metric"><b>1 + 5</b><span>fact + dimension tables</span></div>
+          <div class="metric"><b>2</b><span>n&#1EC1;n t&#1EA3ng: Mobile / PC</span></div>
+        </div>
+        <div class="proj-foot">
+          <div class="stack"><span class="mini">Spark</span><span class="mini">HDFS</span><span class="mini">GeoIP</span><span class="mini">Bash</span><span class="mini">Parquet</span></div>
+          <a href="https://github.com/Datt106/DashBoard" target="_blank" rel="noopener">Xem repo &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card proj">
+        <div class="proj-head">
+          <h3>Sales &amp; Revenue Analysis</h3>
+          <span class="flag">ETL</span>
+        </div>
+        <p>H&#1EC7; th&#1ED1;ng kho d&#1EEB; li&#1EC7;u ph&acirc;n t&iacute;ch doanh thu b&#225;n h&agrave;ng tr&ecirc;n SQL Server v&#1EDB;i ETL b&#1EB1ng SSIS, hi&#7871;n th&#1ECB9 b&aacute;o c&aacute;o qua Power BI.</p>
+        <ul>
+          <li>Star Schema: fact <code>Fact_Sales</code> + dimensions Date, Product, Customer, Territory</li>
+          <li>ETL 3 b&#01B0;&#1EDBc: Extract t&#1EEB SQL Server/flat file &rarr; Transform (l&agrave;m s&#1EA1;ch, chu&#1EA9;n h&oacute;a ng&agrave;y th&aacute;ng, lookup surrogate key, derived column) &rarr; Load v&agrave;o warehouse</li>
+          <li>Th&#7911; t&#1EF1; load b&#1EAFt bu&#1ED9c: Dimension tr&#01B0;&#1EDBc, Fact sau</li>
+          <li>Dashboard Power BI tr&ecirc;n n&#1EC1;n warehouse, refresh theo y&ecirc;u c&#1EA7u</li>
+        </ul>
+        <div class="metrics">
+          <div class="metric"><b>4</b><span>dimension tables</span></div>
+          <div class="metric"><b>3</b><span>b&#01B0;&#1EDBc ETL chu&#1EA9;n</span></div>
+        </div>
+        <div class="proj-foot">
+          <div class="stack"><span class="mini">SQL Server</span><span class="mini">SSIS</span><span class="mini">Power BI</span><span class="mini">Star Schema</span></div>
+          <a href="https://github.com/Datt106/Sales-Revenue-Analysis" target="_blank" rel="noopener">Xem repo &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card proj">
+        <div class="proj-head">
+          <h3>DE Genesis &mdash; M&ocirc;i tr&#01B0;&#1EDDDEng 6 tu&#1EA7;n</h3>
+          <span class="flag">Lab</span>
+        </div>
+        <p>M&ocirc;i tr&#01B0;&#1EDDDEng Docker hi&#7871;n th&#1EF1;c roadmap Data Engineering 6 tu&#1EA7;n, d&#1EF1;ng tr&ecirc;n t&#1EEBng profile c&ocirc;ng c&#7879; Python/Java/SQL cho t&#1ED1;i t&#1EEBng ph&#7841;n &#7855;n h&#1ECD9;c.</p>
+        <ul>
+          <li>Tu&#1EA7;n 1&ndash;2: workspace, PostgreSQL, MySQL</li>
+          <li>Tu&#1EA7;n 3: HDFS, Spark &middot; Tu&#1EA7;n 4: Kafka &middot; Tu&#1EA7;n 5: Airflow, NiFi</li>
+          <li>Tu&#1EA7;n 6: Prometheus, Grafana</li>
+          <li>Script <code>check-env.ps1</code>, <code>verify-roadmap.ps1</code>, <code>start.ps1</code>, <code>stop.ps1</code> cho Windows/PowerShell</li>
+          <li>T&agrave;i li&#1EC7;u b&#7893; d&#1EEB; li&#1EC7;u Olist (Brazilian E-Commerce) v&agrave; mock Promotion API 250 s&#7841;n ph&#1EA9m</li>
+        </ul>
+        <div class="metrics">
+          <div class="metric"><b>9+</b><span>d&#1ECB9ch v&#1EE5; Docker</span></div>
+          <div class="metric"><b>6</b><span>tu&#1EA7;n theo profile t&#1EEBng giai &#273;&#7883;n</span></div>
+        </div>
+        <div class="proj-foot">
+          <div class="stack"><span class="mini">Docker</span><span class="mini">Airflow</span><span class="mini">Kafka</span><span class="mini">NiFi</span><span class="mini">Grafana</span></div>
+          <a href="https://github.com/Datt106/DE-Genesis" target="_blank" rel="noopener">Xem repo &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card proj">
+        <div class="proj-head">
+          <h3>Ordering System &mdash; JavaFX</h3>
+          <span class="flag">Backend / UI</span>
+        </div>
+        <p>Ứng dụng quản lý đơn hàng viết bằng JavaFX theo kiến trúc Maven + FXML, lưu trữ SQLite, có unit test với JUnit 5, Mockito và TestFX.</p>
+        <ul>
+          <li>JavaFX 21 + Maven + FXML, kho d&#1EEB; li&#1EC7;u SQLite</li>
+          <li>Tách lớp rõ: model, repository, service, view</li>
+          <li>Test coverage v&#1EDB;i JUnit 5, Mockito, TestFX (UI test)</li>
+        </ul>
+        <div class="proj-foot">
+          <div class="stack"><span class="mini">Java 21</span><span class="mini">JavaFX</span><span class="mini">Maven</span><span class="mini">SQLite</span><span class="mini">JUnit 5</span></div>
+          <a href="https://github.com/Datt106/Ordering_System" target="_blank" rel="noopener">Xem repo &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
